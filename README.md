@@ -18,7 +18,7 @@ ANOMALIE dazu UFO
 UFO = 9^9
 l iki l 1 l uc l
 
-
+LICENSE
 
 NC · iki1uc · Eye Brain Open
 Copyright (c) 2026 iki1uc — Alle Rechte vorbehalten.
